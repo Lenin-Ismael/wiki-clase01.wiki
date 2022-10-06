@@ -7,6 +7,8 @@ Este ciclo de vida no luce muy distinto del ciclo de vida tradicional. Se identi
 
 ![alt text](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTciMe8m4KzUfdmuVyCrT9CIiIAbH00tYaaUOPXaCwYqw&s)
 
+
+
 ## Orígenes del MDD(Desarrollo de software dirigido por modelos)
 
 Si bien MDD define un nuevo paradigma para el desarrollo de software, sus principios fundamentales no constituyen realmente nuevas ideas sino que son reformulaciones y asociaciones de ideas anteriores. MDD es la evolución natural de la ingeniería de software basada en modelos enriquecida mediante el agregado de transformaciones automáticas entre modelos. Por su parte, la técnica de transformaciones sucesivas tampoco es algo novedoso.
