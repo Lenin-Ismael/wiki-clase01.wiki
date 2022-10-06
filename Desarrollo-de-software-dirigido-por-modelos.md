@@ -5,7 +5,7 @@ Este ciclo de vida no luce muy distinto del ciclo de vida tradicional. Se identi
 * Modelos que especifican el sistema en términos de construcciones de implementación disponibles en alguna tecnología específica.
 * Modelos que representan el código fuente en sí mismo.
 
-![alt text](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTciMe8m4KzUfdmuVyCrT9CIiIAbH00tYaaUOPXaCwYqw&s)
+![alt text](https://raw.githubusercontent.com/Lenin-Ismael/wiki-clase01/main/Marco-de-trabajo-para-el-desarrollo-dirigido-por-modelos-MDD.png)
 
 
 
